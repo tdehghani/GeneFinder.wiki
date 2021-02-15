@@ -1,2 +1,3 @@
+![](https://github.com/tdehghani/GeneFinder/blob/main/gene_finder.JPG)
 Welcome to the GeneFinder wiki!
 The Gene_Finder is a Python program that can be widely used in clinical applications for the identification of potential genes and variants in whole-exome or whole-genome sequencing data. Starting from VCF or annotated files in different formats (e.g. ‘.txt’, ‘.xlsx’, ‘.xls’), it will find genes while specifying their determined locations in files. The VCF or annotated files are analyzed according to user-defined paths as well as results will be stored in the user-defined path. TheGene_Finderwas tested and executed on a computer with Microsoft Windows 10 Enterprise with an Intel Core i7 x64 processor, 2.5 GHz CPU, and 16 GB of RAM.
